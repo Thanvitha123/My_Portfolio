@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanvitha H M | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        :root {
+            --neon-cyan: #00f7ff;
+            --neon-purple: #c300ff;
+        }
+        
+        * {
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 150ms;
+        }
+        
+        .tail-container * { font-family: 'Inter', system_ui, sans-serif; }
+        .heading-font { font-family: 'Playfair Display', sans-serif; }
+
+        .hero-bg {
+            background: radial-gradient(circle at 30% 20%, rgba(195, 0, 255, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(0, 247, 255, 0.15) 0%, transparent 50%);
+        }
+        
+        .neon-text {
+            text-shadow: 0 0 10px #00f7ff, 0 0 20px #00f7ff, 0 0 40px #c300ff;
+        }
+    </style>
+</head>
+<body class="tail-container bg-[#0a0a0a] text-white overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-lg border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-8 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-[#00f7ff] to-[#c300ff] flex items-center justify-center text-black font-bold text-2xl">T</div>
+                <span class="text-2xl font-semibold tracking-tighter heading-font">Thanvitha H M</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm uppercase tracking-widest font-medium">
+                <a href="#about" class="hover:text-[#00f7ff]">About</a>
+                <a href="#education" class="hover:text-[#00f7ff]">Education</a>
+                <a href="#skills" class="hover:text-[#00f7ff]">Skills</a>
+                <a href="#projects" class="hover:text-[#00f7ff]">Projects</a>
+                <a href="#certifications" class="hover:text-[#00f7ff]">Certifications</a>
+                <a href="#contact" class="hover:text-[#00f7ff]">Contact</a>
+            </div>
+            <a href="https://github.com" target="_blank" class="flex items-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 rounded-3xl text-sm font-semibold border border-white/20 hover:border-[#c300ff]">
+                <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <button onclick="toggleMobileMenu()" class="md:hidden text-3xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-black/95 px-8 py-6 border-t border-white/10">
+            <div class="flex flex-col gap-6 text-lg">
+                <a href="#about" onclick="toggleMobileMenu()" class="hover:text-[#00f7ff]">About</a>
+                <a href="#education" onclick="toggleMobileMenu()" class="hover:text-[#00f7ff]">Education</a>
+                <a href="#skills" onclick="toggleMobileMenu()" class="hover:text-[#00f7ff]">Skills</a>
+                <a href="#projects" onclick="toggleMobileMenu()" class="hover:text-[#00f7ff]">Projects</a>
+                <a href="#certifications" onclick="toggleMobileMenu()" class="hover:text-[#00f7ff]">Certifications</a>
+                <a href="#contact" onclick="toggleMobileMenu()" class="hover:text-[#00f7ff]">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center">
+            
+            <!-- Left Content -->
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 px-6 py-2 rounded-3xl bg-white/5 border border-white/10 text-sm font-medium">
+                    <div class="w-2 h-2 bg-[#00f7ff] rounded-full animate-pulse"></div>
+                    Aspiring Computer Science Engineer
+                </div>
+                
+                <h1 class="text-7xl md:text-8xl font-bold heading-font leading-none neon-text">
+                    THANVITHA<br>H M
+                </h1>
+                
+                <p class="text-3xl text-[#00f7ff] font-light tracking-wider">
+                    Turning data into insight.<br>
+                    Code into impact.
+                </p>
+                
+                <p class="max-w-md text-lg text-gray-300">
+                    Aspiring Computer Science professional passionate about developing innovative software solutions and learning cutting-edge technologies. 
+                    Committed to continuous growth, problem-solving, and making a meaningful impact in the tech industry.
+                </p>
+                
+                <div class="flex gap-6">
+                    <a href="#projects" class="px-10 py-5 bg-gradient-to-r from-[#00f7ff] to-[#c300ff] text-black font-semibold text-lg rounded-3xl flex items-center gap-3">
+                        SEE MY WORK <i class="fa-solid fa-rocket"></i>
+                    </a>
+                    <a href="#contact" class="px-10 py-5 border-2 border-white/30 hover:border-[#c300ff] text-white font-semibold text-lg rounded-3xl">
+                        LET'S CONNECT
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Photo - Clean with no moving lines -->
+            <div class="relative flex justify-center">
+                <div class="w-80 h-[28rem] rounded-[3rem] border-8 border-white/10 bg-gradient-to-br from-[#1a0033] to-[#002b33] overflow-hidden relative shadow-2xl">
+                    <img src="thanvitha.jpg" 
+                         alt="Thanvitha H M"
+                         class="w-full h-full object-contain">
+                    <!-- Static neon borders only -->
+                    <div class="absolute inset-0 border-4 border-[#00f7ff]/30 rounded-[3rem]"></div>
+                    <div class="absolute inset-4 border-2 border-[#c300ff]/30 rounded-[2.5rem]"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-7xl mx-auto px-8 py-24 border-t border-white/10">
+        <div class="grid md:grid-cols-12 gap-16">
+            <div class="md:col-span-5">
+                <span class="uppercase text-sm tracking-[3px] text-[#c300ff]">CHAPTER 01</span>
+                <h2 class="text-5xl font-bold heading-font mt-3">My Story</h2>
+            </div>
+            <div class="md:col-span-7 text-lg leading-relaxed text-gray-300">
+                <p class="mb-8">
+                    Aspiring Computer Science professional seeking to leverage my programming knowledge and analytical skills in a challenging IT environment. 
+                    Passionate about developing innovative software solutions and learning cutting-edge technologies.
+                </p>
+                <p>
+                    Eager to contribute to team success while gaining hands-on experience in real-world projects. 
+                    Committed to continuous growth, problem-solving, and making a meaningful impact in the tech industry.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="max-w-7xl mx-auto px-8 py-24">
+        <span class="uppercase text-sm tracking-[3px] text-[#c300ff]">CHAPTER 02</span>
+        <h2 class="text-5xl font-bold heading-font mt-3 mb-16">Education</h2>
+        
+        <div class="space-y-12">
+            <div class="flex flex-col md:flex-row gap-8 bg-white/5 rounded-3xl p-8">
+                <div class="md:w-48 text-sm font-medium uppercase tracking-widest text-gray-400">09/2024 — 07/2028</div>
+                <div class="flex-1">
+                    <h3 class="text-2xl font-semibold">B.E. Computer Science & Engineering</h3>
+                    <p class="text-[#00f7ff]">Pes Institute of Technology and Management • CGPA: 9.2/10</p>
+                </div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row gap-8 bg-white/5 rounded-3xl p-8">
+                <div class="md:w-48 text-sm font-medium uppercase tracking-widest text-gray-400">05/2022 — 04/2024</div>
+                <div class="flex-1">
+                    <h3 class="text-2xl font-semibold">Pre-University Course</h3>
+                    <p class="text-[#00f7ff]">DVS Composite PU College • 93%</p>
+                </div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row gap-8 bg-white/5 rounded-3xl p-8">
+                <div class="md:w-48 text-sm font-medium uppercase tracking-widest text-gray-400">05/2019 — 04/2022</div>
+                <div class="flex-1">
+                    <h3 class="text-2xl font-semibold">Secondary School Leaving Certificate</h3>
+                    <p class="text-[#00f7ff]">Kasturaba Girls High School • 98.08%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="max-w-7xl mx-auto px-8 py-24 bg-white/5">
+        <span class="uppercase text-sm tracking-[3px] text-[#c300ff]">CHAPTER 03</span>
+        <h2 class="text-5xl font-bold heading-font mt-3 mb-16">Technical Arsenal</h2>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-black rounded-3xl p-8">
+                <h4 class="text-[#00f7ff] uppercase text-sm mb-6">Languages</h4>
+                <div class="flex flex-wrap gap-3">
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">Python</span>
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">C</span>
+                </div>
+            </div>
+            <div class="bg-black rounded-3xl p-8">
+                <h4 class="text-[#c300ff] uppercase text-sm mb-6">Web Development</h4>
+                <div class="flex flex-wrap gap-3">
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">HTML</span>
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">CSS</span>
+                </div>
+            </div>
+            <div class="bg-black rounded-3xl p-8">
+                <h4 class="text-[#00f7ff] uppercase text-sm mb-6">Tools & Platforms</h4>
+                <div class="flex flex-wrap gap-3">
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">Git</span>
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">VS Code</span>
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">Pandas</span>
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">NumPy</span>
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">Matplotlib</span>
+                    <span class="px-6 py-3 bg-[#1a1a1a] rounded-2xl text-lg">Scikit-learn</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section id="projects" class="max-w-7xl mx-auto px-8 py-24">
+        <span class="uppercase text-sm tracking-[3px] text-[#c300ff]">CHAPTER 04</span>
+        <h2 class="text-5xl font-bold heading-font mt-3 mb-16">Featured Project</h2>
+        
+        <div class="bg-gradient-to-br from-[#1a0033] to-[#002b33] rounded-3xl p-10 md:p-16">
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-2/3">
+                    <div class="uppercase text-xs tracking-widest mb-4 text-[#00f7ff]">2025 • Data Science • Machine Learning</div>
+                    <h3 class="text-4xl font-bold heading-font leading-tight">Students Performance Enhancement Using Statistical Distribution of Data</h3>
+                    <ul class="mt-10 space-y-6 text-gray-200">
+                        <li class="flex gap-4"><i class="fa-solid fa-check text-[#c300ff] mt-1"></i> Analyzed academic datasets using <span class="text-[#00f7ff]">Pandas, NumPy, and Matplotlib</span></li>
+                        <li class="flex gap-4"><i class="fa-solid fa-check text-[#c300ff] mt-1"></i> Applied statistical methods and visualizations to recommend targeted improvement strategies</li>
+                        <li class="flex gap-4"><i class="fa-solid fa-check text-[#c300ff] mt-1"></i> Built <span class="text-[#c300ff]">Scikit-learn</span> clustering and classification models for performance segmentation</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/3 bg-black/40 rounded-3xl p-8 flex flex-col justify-center items-center text-center">
+                    <div class="text-6xl mb-6">📊</div>
+                    <p class="text-[#00f7ff] font-medium">Source Code Available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="max-w-7xl mx-auto px-8 py-24 bg-white/5">
+        <span class="uppercase text-sm tracking-[3px] text-[#c300ff]">CHAPTER 05</span>
+        <h2 class="text-5xl font-bold heading-font mt-3 mb-16">Certifications</h2>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-black rounded-3xl p-8">
+                <p class="text-xs text-gray-400">Jun 2025</p>
+                <p class="text-xl font-semibold mt-4">Problem Solving (Basic)</p>
+                <p class="text-[#00f7ff]">HackerRank</p>
+                <p class="text-sm mt-8 text-gray-400">Learned to apply logic, loops, and functions to solve basic algorithmic problems.</p>
+            </div>
+            <div class="bg-black rounded-3xl p-8">
+                <p class="text-xs text-gray-400">Apr 2025</p>
+                <p class="text-xl font-semibold mt-4">Cyber Security</p>
+                <p class="text-[#c300ff]">ISEA-MeiTY</p>
+                <p class="text-sm mt-8 text-gray-400">Learned safe online practices, cyber laws, data privacy awareness, common cyber threats, CIA triad, and basics of network security.</p>
+            </div>
+            <div class="bg-black rounded-3xl p-8">
+                <p class="text-xs text-gray-400">Feb 2025</p>
+                <p class="text-xl font-semibold mt-4">Python Fundamentals</p>
+                <p class="text-[#00f7ff]">Infosys Springboard</p>
+                <p class="text-sm mt-8 text-gray-400">Gained knowledge of Python basics, Control flow, and modular coding through practical exercise.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-7xl mx-auto px-8 py-24 bg-gradient-to-br from-[#0a0a0a] to-[#1a0033]">
+        <div class="text-center max-w-xl mx-auto">
+            <h2 class="text-5xl font-bold heading-font mb-6">Let's Build Something Amazing Together</h2>
+            <p class="text-xl text-gray-400 mb-12">Based in Shivamogga, Karnataka • Open to internships and opportunities</p>
+            
+            <a href="mailto:thanvith83@gmail.com" class="inline-flex items-center justify-center gap-4 text-2xl px-16 py-7 bg-white text-black rounded-3xl font-semibold hover:scale-105">
+                <i class="fa-solid fa-paper-plane"></i>
+                SEND ME A MESSAGE
+            </a>
+            
+            <div class="mt-16 text-sm text-gray-400">
+                Phone: +91 8217852217<br>
+                Email: thanvith83@gmail.com
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-10 text-center text-xs text-gray-500 border-t border-white/10">
+        © 2026 Thanvitha H M
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
